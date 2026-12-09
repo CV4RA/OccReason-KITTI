@@ -1,0 +1,53 @@
+{
+  "V4_ENV_rule_ceilings": {
+    "n_train": 3450,
+    "n_val": 682,
+    "val_pos_rate": 50.0,
+    "coord_only_gbdt_auroc": 47.34,
+    "ray_mask_only_gbdt_auroc": 50.48,
+    "full_10feat_geom_rule_auroc": 56.98,
+    "full_10feat_geom_rule_4way_acc": 45.45
+  },
+  "numeric_spacing_gate": {
+    "V4-CLR-SYM": 42.21,
+    "V4-BND-SYM": 24.29
+  },
+  "text_shortcut_gate": {
+    "V4-BND-SYM": {
+      "n_train": 3834,
+      "n_val": 815,
+      "q_only_lr": 24.05,
+      "opt_only_lr": 24.05
+    },
+    "V4-CLR-SYM": {
+      "n_train": 3834,
+      "n_val": 815,
+      "q_only_lr": 25.64,
+      "opt_only_lr": 25.64
+    },
+    "V4-COR": {
+      "n_train": 3834,
+      "n_val": 815,
+      "q_only_lr": 24.29,
+      "opt_only_lr": 24.29
+    },
+    "V4-ENV": {
+      "n_train": 3450,
+      "n_val": 682,
+      "q_only_lr": 25.22,
+      "opt_only_lr": 25.95
+    },
+    "V4-VIS-ORI": {
+      "n_train": 3129,
+      "n_val": 841,
+      "q_only_lr": 23.66,
+      "opt_only_lr": 25.68
+    },
+    "V4-VIS-VOL": {
+      "n_train": 2968,
+      "n_val": 748,
+      "q_only_lr": 23.53,
+      "opt_only_lr": 25.67
+    }
+  }
+}

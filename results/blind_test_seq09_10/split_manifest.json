@@ -1,0 +1,338 @@
+{
+  "protocol": "Strict Zero-Leakage 3-Way Sequence Split (Train 00-07 / Val 08 / Blind Test 09-10)",
+  "train_seqs": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07"
+  ],
+  "val_seqs": [
+    "08"
+  ],
+  "test_seqs": [
+    "09",
+    "10"
+  ],
+  "zero_overlap_assertions": {
+    "train_val_disjoint": true,
+    "train_test_disjoint": true,
+    "val_test_disjoint": true,
+    "sample_level_sequence_verified": true,
+    "quartile_cutoffs_train_only": true
+  },
+  "frame_counts_by_seq": {
+    "00": 909,
+    "01": 221,
+    "02": 933,
+    "03": 161,
+    "04": 55,
+    "05": 553,
+    "06": 221,
+    "07": 221,
+    "08": 815,
+    "09": 319,
+    "10": 241
+  },
+  "frame_counts_by_split": {
+    "train": 3274,
+    "val": 815,
+    "test": 560
+  },
+  "qa_counts_by_split": {
+    "train": {
+      "total": 18629,
+      "by_subtask": {
+        "V4-ENV": 2720,
+        "V4-VIS-VOL": 2989,
+        "V4-VIS-ORI": 3098,
+        "V4-CLR-SYM": 3274,
+        "V4-BND-SYM": 3274,
+        "V4-COR": 3274
+      }
+    },
+    "val": {
+      "total": 4822,
+      "by_subtask": {
+        "V4-ENV": 702,
+        "V4-VIS-VOL": 794,
+        "V4-VIS-ORI": 881,
+        "V4-CLR-SYM": 815,
+        "V4-BND-SYM": 815,
+        "V4-COR": 815
+      }
+    },
+    "test": {
+      "total": 3781,
+      "by_subtask": {
+        "V4-ENV": 826,
+        "V4-VIS-VOL": 630,
+        "V4-VIS-ORI": 645,
+        "V4-CLR-SYM": 560,
+        "V4-BND-SYM": 560,
+        "V4-COR": 560
+      },
+      "seq09_total": 2315,
+      "seq10_total": 1466,
+      "env_sub_cls": {
+        "hidden_motor": 389,
+        "static_bg": 361,
+        "static_ground": 52,
+        "hidden_vru": 24
+      }
+    }
+  },
+  "natural_prevalence_env": {
+    "val08_total": 6684,
+    "val08_pos": 399,
+    "val08_pos_rate_pct": 5.97,
+    "test09_10_total": 5741,
+    "test09_10_pos": 789,
+    "test09_10_pos_rate_pct": 13.74,
+    "test09_10_sub_cls": {
+      "static_bg": 4415,
+      "static_ground": 537,
+      "hidden_motor": 759,
+      "hidden_vru": 30
+    }
+  },
+  "train_only_quartile_cutoffs": {
+    "V4-CLR-SYM": [
+      1.8,
+      3.6,
+      5.2
+    ],
+    "V4-BND-SYM": [
+      12.5,
+      15.5,
+      19.3
+    ]
+  },
+  "sha256_checksums": {
+    "occreason_clean_blind.jsonl": "f9bde04d8228976d5b4d19f08485e7980327090c207a9844af97b9c492f6df89",
+    "env_natural_prevalence_val08.jsonl": "c8fbb04ab0f5d628926425342f8f811a01b65e5b7716543b2920875fd33c570f",
+    "env_natural_prevalence_test09_10.jsonl": "3542c26421b512f4620e523c248dc14410f1bea93a43372036b87f6582c00d2a"
+  },
+  "anti_shortcut_and_rule_gates": {
+    "val_seq08": {
+      "eval_tag": "val_seq08",
+      "V4_ENV_rule_ceilings": {
+        "n_train": 2720,
+        "n_eval": 702,
+        "eval_pos_rate": 50.0,
+        "coord_only_gbdt_auroc": 48.14,
+        "ray_mask_only_gbdt_auroc": 53.95,
+        "full_10feat_geom_rule_auroc": 54.91,
+        "full_10feat_geom_rule_4way_acc": 44.59
+      },
+      "numeric_spacing_gate": {
+        "V4-CLR-SYM": 21.6,
+        "V4-BND-SYM": 22.7
+      },
+      "text_shortcut_gate": {
+        "V4-BND-SYM": {
+          "n_train": 3274,
+          "n_eval": 815,
+          "q_only_lr": 24.79,
+          "opt_only_lr": 24.79
+        },
+        "V4-CLR-SYM": {
+          "n_train": 3274,
+          "n_eval": 815,
+          "q_only_lr": 23.93,
+          "opt_only_lr": 23.93
+        },
+        "V4-COR": {
+          "n_train": 3274,
+          "n_eval": 815,
+          "q_only_lr": 24.29,
+          "opt_only_lr": 24.29
+        },
+        "V4-ENV": {
+          "n_train": 2720,
+          "n_eval": 702,
+          "q_only_lr": 24.22,
+          "opt_only_lr": 25.07
+        },
+        "V4-VIS-ORI": {
+          "n_train": 3098,
+          "n_eval": 881,
+          "q_only_lr": 25.31,
+          "opt_only_lr": 24.29
+        },
+        "V4-VIS-VOL": {
+          "n_train": 2989,
+          "n_eval": 794,
+          "q_only_lr": 23.3,
+          "opt_only_lr": 24.69
+        }
+      }
+    },
+    "blind_test_seq09_10": {
+      "eval_tag": "blind_test_seq09_10",
+      "V4_ENV_rule_ceilings": {
+        "n_train": 2720,
+        "n_eval": 826,
+        "eval_pos_rate": 50.0,
+        "coord_only_gbdt_auroc": 60.3,
+        "ray_mask_only_gbdt_auroc": 46.62,
+        "full_10feat_geom_rule_auroc": 64.98,
+        "full_10feat_geom_rule_4way_acc": 54.96
+      },
+      "numeric_spacing_gate": {
+        "V4-CLR-SYM": 20.0,
+        "V4-BND-SYM": 28.57
+      },
+      "text_shortcut_gate": {
+        "V4-BND-SYM": {
+          "n_train": 3274,
+          "n_eval": 560,
+          "q_only_lr": 25.71,
+          "opt_only_lr": 25.71
+        },
+        "V4-CLR-SYM": {
+          "n_train": 3274,
+          "n_eval": 560,
+          "q_only_lr": 24.11,
+          "opt_only_lr": 24.11
+        },
+        "V4-COR": {
+          "n_train": 3274,
+          "n_eval": 560,
+          "q_only_lr": 25.0,
+          "opt_only_lr": 25.0
+        },
+        "V4-ENV": {
+          "n_train": 2720,
+          "n_eval": 826,
+          "q_only_lr": 22.88,
+          "opt_only_lr": 24.46
+        },
+        "V4-VIS-ORI": {
+          "n_train": 3098,
+          "n_eval": 645,
+          "q_only_lr": 25.58,
+          "opt_only_lr": 23.1
+        },
+        "V4-VIS-VOL": {
+          "n_train": 2989,
+          "n_eval": 630,
+          "q_only_lr": 25.71,
+          "opt_only_lr": 25.4
+        }
+      }
+    },
+    "blind_test_seq09": {
+      "eval_tag": "blind_test_seq09",
+      "V4_ENV_rule_ceilings": {
+        "n_train": 2720,
+        "n_eval": 403,
+        "eval_pos_rate": 56.58,
+        "coord_only_gbdt_auroc": 59.96,
+        "ray_mask_only_gbdt_auroc": 54.62,
+        "full_10feat_geom_rule_auroc": 75.71,
+        "full_10feat_geom_rule_4way_acc": 61.29
+      },
+      "numeric_spacing_gate": {
+        "V4-CLR-SYM": 21.94,
+        "V4-BND-SYM": 31.35
+      },
+      "text_shortcut_gate": {
+        "V4-BND-SYM": {
+          "n_train": 3274,
+          "n_eval": 319,
+          "q_only_lr": 27.27,
+          "opt_only_lr": 27.27
+        },
+        "V4-CLR-SYM": {
+          "n_train": 3274,
+          "n_eval": 319,
+          "q_only_lr": 21.94,
+          "opt_only_lr": 21.94
+        },
+        "V4-COR": {
+          "n_train": 3274,
+          "n_eval": 319,
+          "q_only_lr": 25.08,
+          "opt_only_lr": 25.08
+        },
+        "V4-ENV": {
+          "n_train": 2720,
+          "n_eval": 403,
+          "q_only_lr": 21.34,
+          "opt_only_lr": 26.05
+        },
+        "V4-VIS-ORI": {
+          "n_train": 3098,
+          "n_eval": 486,
+          "q_only_lr": 25.31,
+          "opt_only_lr": 23.05
+        },
+        "V4-VIS-VOL": {
+          "n_train": 2989,
+          "n_eval": 469,
+          "q_only_lr": 24.31,
+          "opt_only_lr": 25.8
+        }
+      }
+    },
+    "blind_test_seq10": {
+      "eval_tag": "blind_test_seq10",
+      "V4_ENV_rule_ceilings": {
+        "n_train": 2720,
+        "n_eval": 423,
+        "eval_pos_rate": 43.74,
+        "coord_only_gbdt_auroc": 60.83,
+        "ray_mask_only_gbdt_auroc": 39.87,
+        "full_10feat_geom_rule_auroc": 55.3,
+        "full_10feat_geom_rule_4way_acc": 48.94
+      },
+      "numeric_spacing_gate": {
+        "V4-CLR-SYM": 17.43,
+        "V4-BND-SYM": 24.9
+      },
+      "text_shortcut_gate": {
+        "V4-BND-SYM": {
+          "n_train": 3274,
+          "n_eval": 241,
+          "q_only_lr": 23.65,
+          "opt_only_lr": 23.65
+        },
+        "V4-CLR-SYM": {
+          "n_train": 3274,
+          "n_eval": 241,
+          "q_only_lr": 26.97,
+          "opt_only_lr": 26.97
+        },
+        "V4-COR": {
+          "n_train": 3274,
+          "n_eval": 241,
+          "q_only_lr": 24.9,
+          "opt_only_lr": 24.9
+        },
+        "V4-ENV": {
+          "n_train": 2720,
+          "n_eval": 423,
+          "q_only_lr": 24.35,
+          "opt_only_lr": 22.93
+        },
+        "V4-VIS-ORI": {
+          "n_train": 3098,
+          "n_eval": 159,
+          "q_only_lr": 26.42,
+          "opt_only_lr": 23.27
+        },
+        "V4-VIS-VOL": {
+          "n_train": 2989,
+          "n_eval": 161,
+          "q_only_lr": 29.81,
+          "opt_only_lr": 24.22
+        }
+      }
+    }
+  },
+  "elapsed_s": 62.0
+}

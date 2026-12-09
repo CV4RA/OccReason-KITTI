@@ -1,0 +1,82 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 11.2535,
+    "train_acc": 57.86,
+    "val_acc": 57.69,
+    "val_epi_acc": 84.13,
+    "val_ssc_occ_iou": 38.43,
+    "peak_vram_gb": 66.36,
+    "elapsed_s": 1125.1
+  },
+  {
+    "epoch": 2,
+    "train_loss": 6.52,
+    "train_acc": 60.9,
+    "val_acc": 60.06,
+    "val_epi_acc": 86.75,
+    "val_ssc_occ_iou": 39.36,
+    "peak_vram_gb": 66.36,
+    "elapsed_s": 1084.7
+  },
+  {
+    "epoch": 3,
+    "train_loss": 5.7407,
+    "train_acc": 61.82,
+    "val_acc": 61.68,
+    "val_epi_acc": 85.35,
+    "val_ssc_occ_iou": 40.31,
+    "peak_vram_gb": 66.36,
+    "elapsed_s": 1087.8
+  },
+  {
+    "epoch": 4,
+    "train_loss": 5.2415,
+    "train_acc": 62.82,
+    "val_acc": 61.1,
+    "val_epi_acc": 87.37,
+    "val_ssc_occ_iou": 41.52,
+    "peak_vram_gb": 66.36,
+    "elapsed_s": 1087.4
+  },
+  {
+    "epoch": 5,
+    "train_loss": 4.9468,
+    "train_acc": 63.71,
+    "val_acc": 60.58,
+    "val_epi_acc": 88.21,
+    "val_ssc_occ_iou": 41.61,
+    "peak_vram_gb": 66.36,
+    "elapsed_s": 1087.4
+  },
+  {
+    "epoch": 6,
+    "train_loss": 4.6684,
+    "train_acc": 64.98,
+    "val_acc": 63.22,
+    "val_epi_acc": 88.09,
+    "val_ssc_occ_iou": 42.03,
+    "peak_vram_gb": 66.36,
+    "elapsed_s": 1089.9
+  },
+  {
+    "epoch": 7,
+    "train_loss": 4.4629,
+    "train_acc": 65.87,
+    "val_acc": 63.56,
+    "val_epi_acc": 88.21,
+    "val_ssc_occ_iou": 41.96,
+    "peak_vram_gb": 66.36,
+    "elapsed_s": 1088.3
+  },
+  {
+    "epoch": 8,
+    "train_loss": 4.3219,
+    "train_acc": 66.24,
+    "val_acc": 63.29,
+    "val_epi_acc": 88.16,
+    "val_ssc_occ_iou": 42.11,
+    "peak_vram_gb": 66.36,
+    "elapsed_s": 1086.4
+  }
+]

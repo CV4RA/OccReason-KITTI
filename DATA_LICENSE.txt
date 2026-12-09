@@ -1,0 +1,10 @@
+OccReason-KITTI derived annotations and evaluation records
+----------------------------------------------------------------
+These data are derived from SemanticKITTI and the KITTI Vision Benchmark.
+SemanticKITTI: Jens Behley et al., ICCV 2019, https://semantic-kitti.org/dataset
+KITTI: Andreas Geiger et al., IJRR 2013, https://www.cvlibs.net/datasets/kitti/
+Use and redistribution follow CC BY-NC-SA 4.0 for the SemanticKITTI-derived
+release: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Upstream KITTI data are subject to their separate terms.
+The bundles include annotations or frozen predictions. Download sensor recordings
+and SSC voxel files from their respective upstream publishers.

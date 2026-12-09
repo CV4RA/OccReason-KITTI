@@ -1,0 +1,313 @@
+{
+  "fold_details": [
+    {
+      "fold": 1,
+      "frame_range": [
+        0,
+        1015
+      ],
+      "n_keyframes": 204,
+      "n_env": 132,
+      "n_pos": 79,
+      "n_neg": 53,
+      "best_w": 0.9,
+      "train3_auroc": 73.2,
+      "tie_weights": [
+        0.9
+      ],
+      "auroc_crossfit_oof": 61.92,
+      "auroc_3d_roi_only": 62.81,
+      "auroc_fixed_5050": 60.63,
+      "auroc_orig_5545": 60.56,
+      "auroc_pure3d": 63.92,
+      "auroc_rgb_only": 53.9,
+      "auroc_full10_rule": 48.48
+    },
+    {
+      "fold": 2,
+      "frame_range": [
+        1020,
+        2035
+      ],
+      "n_keyframes": 204,
+      "n_env": 118,
+      "n_pos": 55,
+      "n_neg": 63,
+      "best_w": 1.0,
+      "train3_auroc": 71.8,
+      "tie_weights": [
+        1.0
+      ],
+      "auroc_crossfit_oof": 71.18,
+      "auroc_3d_roi_only": 71.18,
+      "auroc_fixed_5050": 70.68,
+      "auroc_orig_5545": 70.74,
+      "auroc_pure3d": 70.82,
+      "auroc_rgb_only": 57.19,
+      "auroc_full10_rule": 57.06
+    },
+    {
+      "fold": 3,
+      "frame_range": [
+        2040,
+        3055
+      ],
+      "n_keyframes": 204,
+      "n_env": 222,
+      "n_pos": 111,
+      "n_neg": 111,
+      "best_w": 0.95,
+      "train3_auroc": 72.9,
+      "tie_weights": [
+        0.95
+      ],
+      "auroc_crossfit_oof": 69.69,
+      "auroc_3d_roi_only": 69.71,
+      "auroc_fixed_5050": 64.04,
+      "auroc_orig_5545": 64.26,
+      "auroc_pure3d": 70.34,
+      "auroc_rgb_only": 66.22,
+      "auroc_full10_rule": 55.36
+    },
+    {
+      "fold": 4,
+      "frame_range": [
+        3060,
+        4070
+      ],
+      "n_keyframes": 203,
+      "n_env": 210,
+      "n_pos": 96,
+      "n_neg": 114,
+      "best_w": 0.95,
+      "train3_auroc": 68.86,
+      "tie_weights": [
+        0.95
+      ],
+      "auroc_crossfit_oof": 77.02,
+      "auroc_3d_roi_only": 77.06,
+      "auroc_fixed_5050": 74.72,
+      "auroc_orig_5545": 74.73,
+      "auroc_pure3d": 77.48,
+      "auroc_rgb_only": 64.97,
+      "auroc_full10_rule": 56.36
+    }
+  ],
+  "protocol_summary": {
+    "3D_RoI_Only_LoRA": {
+      "pooled_auroc": 71.69,
+      "mean_4fold_auroc": 70.19,
+      "block16_auroc_ci95": [
+        65.24,
+        76.84
+      ],
+      "ece": 0.0613,
+      "block16_ece_ci95": [
+        0.0451,
+        0.1107
+      ],
+      "brier": 0.219,
+      "match_pair_9343": 68.95,
+      "bipartite_1to1": 73.94
+    },
+    "Fixed_5050_LoRA": {
+      "pooled_auroc": 68.78,
+      "mean_4fold_auroc": 67.52,
+      "block16_auroc_ci95": [
+        63.03,
+        73.13
+      ],
+      "ece": 0.1512,
+      "block16_ece_ci95": [
+        0.1134,
+        0.1967
+      ],
+      "brier": 0.2418,
+      "match_pair_9343": 64.98,
+      "bipartite_1to1": 70.61
+    },
+    "Orig_5545_LoRA": {
+      "pooled_auroc": 68.83,
+      "mean_4fold_auroc": 67.57,
+      "block16_auroc_ci95": [
+        63.09,
+        73.18
+      ],
+      "ece": 0.1295,
+      "block16_ece_ci95": [
+        0.0976,
+        0.1748
+      ],
+      "brier": 0.2363,
+      "match_pair_9343": 65.0,
+      "bipartite_1to1": 70.61
+    },
+    "CrossFit_4Fold_OOF_LoRA": {
+      "pooled_auroc": 71.55,
+      "mean_4fold_auroc": 69.95,
+      "block16_auroc_ci95": [
+        64.9,
+        76.77
+      ],
+      "ece": 0.0526,
+      "block16_ece_ci95": [
+        0.0415,
+        0.1095
+      ],
+      "brier": 0.2185,
+      "match_pair_9343": 68.54,
+      "bipartite_1to1": 73.64
+    },
+    "Pure3D_QG3DGC": {
+      "pooled_auroc": 72.05,
+      "mean_4fold_auroc": 70.64,
+      "block16_auroc_ci95": [
+        65.67,
+        76.73
+      ],
+      "ece": 0.0599,
+      "block16_ece_ci95": [
+        0.0496,
+        0.1087
+      ],
+      "brier": 0.2177,
+      "match_pair_9343": 70.19,
+      "bipartite_1to1": 75.0
+    },
+    "RGB_Only_LoRA": {
+      "pooled_auroc": 62.32,
+      "mean_4fold_auroc": 60.57,
+      "block16_auroc_ci95": [
+        55.99,
+        66.42
+      ],
+      "ece": 0.2768,
+      "block16_ece_ci95": [
+        0.2314,
+        0.3334
+      ],
+      "brier": 0.3115,
+      "match_pair_9343": 59.39,
+      "bipartite_1to1": 62.27
+    },
+    "Full10_Rule_GBDT": {
+      "pooled_auroc": 54.68,
+      "mean_4fold_auroc": 54.31,
+      "block16_auroc_ci95": [
+        48.47,
+        60.16
+      ],
+      "ece": 0.1187,
+      "block16_ece_ci95": [
+        0.0816,
+        0.1798
+      ],
+      "brier": 0.2687,
+      "match_pair_9343": 51.92,
+      "bipartite_1to1": 53.33
+    }
+  },
+  "paired_env_comparisons": {
+    "3D_RoI_Only_minus_Orig_5545_AUROC": {
+      "delta": 2.86,
+      "ci95": [
+        -1.3,
+        6.51
+      ]
+    },
+    "3D_RoI_Only_minus_Orig_5545_ECE": {
+      "delta": -0.0682,
+      "ci95": [
+        -0.1066,
+        -0.0077
+      ]
+    },
+    "3D_RoI_Only_minus_Fixed_5050_AUROC": {
+      "delta": 2.91,
+      "ci95": [
+        -1.22,
+        6.6
+      ]
+    },
+    "3D_RoI_Only_minus_RGB_AUROC": {
+      "delta": 9.37,
+      "ci95": [
+        3.17,
+        16.7
+      ]
+    },
+    "3D_RoI_Only_minus_Full10_AUROC": {
+      "delta": 17.01,
+      "ci95": [
+        10.77,
+        23.22
+      ]
+    },
+    "CrossFit_OOF_minus_Orig_5545_AUROC": {
+      "delta": 2.72,
+      "ci95": [
+        -1.17,
+        6.29
+      ]
+    },
+    "CrossFit_OOF_minus_RGB_AUROC": {
+      "delta": 9.23,
+      "ci95": [
+        3.02,
+        16.63
+      ]
+    },
+    "CrossFit_OOF_minus_Full10_AUROC": {
+      "delta": 16.87,
+      "ci95": [
+        10.53,
+        23.13
+      ]
+    }
+  },
+  "paired_umodel_vs_hlm": {
+    "combined_errauc": 67.92,
+    "hlm_only_errauc": 67.7,
+    "delta_errauc": 0.22,
+    "delta_errauc_block16_ci95": [
+      -1.31,
+      1.69
+    ],
+    "combined_aurc": 27.23,
+    "hlm_only_aurc": 27.7,
+    "delta_aurc": -0.48,
+    "delta_aurc_block16_ci95": [
+      -1.65,
+      0.66
+    ]
+  },
+  "same_sample_env_err_delta_cis": {
+    "RGB_Only_LoRA": {
+      "umod_to_err": 59.04,
+      "uenv_to_err": 53.18,
+      "delta_umod_minus_uenv": 5.86,
+      "block16_ci95": [
+        -3.21,
+        14.85
+      ]
+    },
+    "Pure3D_QG3DGC": {
+      "umod_to_err": 56.46,
+      "uenv_to_err": 58.54,
+      "delta_umod_minus_uenv": -2.08,
+      "block16_ci95": [
+        -11.37,
+        5.63
+      ]
+    },
+    "QG3DGC_7B_LoRA": {
+      "umod_to_err": 59.52,
+      "uenv_to_err": 60.52,
+      "delta_umod_minus_uenv": -1.0,
+      "block16_ci95": [
+        -9.8,
+        10.56
+      ]
+    }
+  }
+}

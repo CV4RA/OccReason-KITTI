@@ -1,0 +1,17 @@
+{
+  "qwen72b_v3_text_only": {
+    "n": 800,
+    "overall_acc": 27.0,
+    "T1_gestalt": 29.0,
+    "T2_shadow4d": 22.0,
+    "T3_corridor": 27.5,
+    "T4_epistemic": 29.5,
+    "occluded_acc": 26.4,
+    "dist_mae_m": 1.39,
+    "vol_rmse_m3": null,
+    "epi_abstention_f1": 47.04,
+    "epi_auroc": 50.99,
+    "bshr_down": 0.0,
+    "delta_gestalt": 0.0
+  }
+}

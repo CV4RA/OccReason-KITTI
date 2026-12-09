@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Large datasets, model weights, and raw archives
+data/
+checkpoints/
+deliverables/
+artifacts/
+outputs/
+.venv/
+.env
+.env.*
+hf_cache/
+logs/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.zip
+*.tar.gz
+*.png
+*.jpg
+*.jpeg
+
+# Large raw JSONL benchmark & prediction dumps (keep compact stats & summaries in results/)
+*.jsonl
+*.jsonl.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+
+paper_icml2027/*.aux
+paper_icml2027/*.bbl
+paper_icml2027/*.blg
+paper_icml2027/*.log
+paper_icml2027/*.out

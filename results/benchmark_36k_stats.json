@@ -1,0 +1,42 @@
+{
+  "version": "v3_full_scale_zero_shortcut",
+  "total_samples": 36134,
+  "by_split": {
+    "train": 29620,
+    "val": 6514
+  },
+  "by_sequence": {
+    "00": 7234,
+    "01": 1626,
+    "02": 6962,
+    "03": 1146,
+    "04": 440,
+    "05": 4352,
+    "06": 1760,
+    "07": 1758,
+    "08": 6514,
+    "09": 2448,
+    "10": 1894
+  },
+  "by_subtype": {
+    "T1-ORI": 4120,
+    "T1-VOL": 4120,
+    "T2-EMG": 4649,
+    "T2-SHD": 4649,
+    "T3-CLR": 4649,
+    "T3-COR": 4649,
+    "T4-ABS": 4649,
+    "T4-BND": 4649
+  },
+  "by_epistemic_state": {
+    "gestalt_recoverable": 20996,
+    "epistemic_blind_spot": 12342,
+    "observable": 2796
+  },
+  "answer_letter_balance": {
+    "A": 9144,
+    "B": 9055,
+    "C": 9067,
+    "D": 8868
+  }
+}

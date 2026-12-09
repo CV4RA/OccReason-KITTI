@@ -1,0 +1,102 @@
+{
+  "q2_independence_and_stratification": {
+    "Dual-Head QG-3DGC (Pure 3D)": {
+      "spearman_all6": -0.024,
+      "dcor_all6": 0.2672,
+      "mi_ksg_all6": 0.322,
+      "nmi_q8_all6": 0.0977,
+      "spearman_env": 0.3249,
+      "dcor_env": 0.4965,
+      "mi_ksg_env": 0.5702,
+      "err_auc_given_low_uenv": 75.78,
+      "err_auc_given_high_uenv": 67.35,
+      "env_auc_given_low_umod": 71.56,
+      "env_auc_given_high_umod": 67.84,
+      "oof_err_mod_only": 72.13,
+      "oof_err_mod_plus_env": 72.1,
+      "oof_env_env_only": 71.13,
+      "oof_env_env_plus_mod": 71.18,
+      "unsupervised_predictive_entropy": {
+        "signal": "pred_entropy",
+        "spearman_vs_uenv": 0.0487,
+        "dcor_vs_uenv": 0.1944,
+        "mi_ksg_vs_uenv": 0.4999,
+        "err_auroc": 70.17,
+        "env_auroc": 54.0
+      }
+    },
+    "QG-3DGC + 7B LoRA (Fused)": {
+      "spearman_all6": 0.108,
+      "dcor_all6": 0.1991,
+      "mi_ksg_all6": 0.1822,
+      "nmi_q8_all6": 0.0458,
+      "spearman_env": 0.3312,
+      "dcor_env": 0.3634,
+      "mi_ksg_env": 0.3291,
+      "err_auc_given_low_uenv": 71.53,
+      "err_auc_given_high_uenv": 62.0,
+      "env_auc_given_low_umod": 71.66,
+      "env_auc_given_high_umod": 63.53,
+      "oof_err_mod_only": 67.83,
+      "oof_err_mod_plus_env": 68.19,
+      "oof_env_env_only": 67.4,
+      "oof_env_env_plus_mod": 67.3,
+      "unsupervised_predictive_entropy": {
+        "signal": "lm_choice_entropy",
+        "spearman_vs_uenv": 0.2297,
+        "dcor_vs_uenv": 0.278,
+        "mi_ksg_vs_uenv": 0.2188,
+        "err_auroc": 67.7,
+        "env_auroc": 50.59
+      }
+    },
+    "RGB-Only 7B LoRA (Fair Base)": {
+      "spearman_all6": 0.4363,
+      "dcor_all6": 0.4277,
+      "mi_ksg_all6": 0.1213,
+      "nmi_q8_all6": 0.1084,
+      "spearman_env": 0.0605,
+      "dcor_env": 0.0677,
+      "mi_ksg_env": 0.0,
+      "err_auc_given_low_uenv": 68.78,
+      "err_auc_given_high_uenv": 63.6,
+      "env_auc_given_low_umod": 66.2,
+      "env_auc_given_high_umod": 58.23,
+      "oof_err_mod_only": 69.47,
+      "oof_err_mod_plus_env": 69.45,
+      "oof_env_env_only": 58.03,
+      "oof_env_env_plus_mod": 58.87,
+      "unsupervised_predictive_entropy": {
+        "signal": "lm_choice_entropy",
+        "spearman_vs_uenv": 0.4363,
+        "dcor_vs_uenv": 0.4277,
+        "mi_ksg_vs_uenv": 0.1213,
+        "err_auroc": 69.5,
+        "env_auroc": 51.52
+      }
+    }
+  },
+  "q3_env_anatomy": {
+    "n_val_env": 682,
+    "n_train_env": 3450,
+    "val_answer_texts": {
+      "High-Risk Blind Spot (Vehicle): occl": 248,
+      "High-Risk Blind Spot (VRU): occluded": 93,
+      "Low-Risk Static Occlusion (Backgroun": 327,
+      "Low-Risk Static Occlusion (Ground): ": 14
+    },
+    "train_answer_texts": {
+      "High-Risk Blind Spot (Vehicle): occl": 1549,
+      "Low-Risk Static Occlusion (Backgroun": 1628,
+      "Low-Risk Static Occlusion (Ground): ": 97,
+      "High-Risk Blind Spot (VRU): occluded": 176
+    },
+    "shadow_ratio_min": 0.702,
+    "shadow_ratio_median": 0.9933,
+    "shadow_ratio_mean": 0.944,
+    "obs_hits_max": 3.0,
+    "obs_hits_zero_pct": 85.34,
+    "obs_hits_le1_pct": 90.76,
+    "front_occluder_present_pct": 60.12
+  }
+}

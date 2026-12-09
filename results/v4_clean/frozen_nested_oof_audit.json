@@ -1,0 +1,50 @@
+{
+  "pure3d_nested_4q_oof_env_quad": {
+    "L/L": {
+      "n": 211,
+      "pos": 57,
+      "err": 61,
+      "acc_pct": 71.09,
+      "occ_pct": 27.01
+    },
+    "H/L": {
+      "n": 133,
+      "pos": 97,
+      "err": 62,
+      "acc_pct": 53.38,
+      "occ_pct": 72.93
+    },
+    "L/H": {
+      "n": 125,
+      "pos": 50,
+      "err": 50,
+      "acc_pct": 60.0,
+      "occ_pct": 40.0
+    },
+    "H/H": {
+      "n": 213,
+      "pos": 137,
+      "err": 103,
+      "acc_pct": 51.64,
+      "occ_pct": 64.32
+    }
+  },
+  "lora_frozen_protocols": {
+    "u_env_3d_only_auroc": 71.69,
+    "u_env_3d_only_ece": 0.061,
+    "u_env_equal5050_auroc": 68.78,
+    "u_env_equal5050_ece": 0.151,
+    "h_lm_only_errauc": 67.7,
+    "h_lm_only_aurc": 27.7,
+    "u_mod_equal5050_errauc": 66.74,
+    "u_mod_equal5050_aurc": 27.93,
+    "nested_4q_oof_env_weights": [
+      0.9,
+      1.0,
+      0.95,
+      0.95
+    ],
+    "nested_4q_oof_env_auroc": 71.55,
+    "nested_4q_oof_env_ece": 0.053
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mode": "qg3dgc_lora",
+  "train_samples": 14500,
+  "train_wall_time_s": 16254.0,
+  "total_wall_time_s": 20197.9,
+  "peak_vram_gb": 26.21,
+  "blind_test_quick_summary": {
+    "all6_acc": 54.14,
+    "env_auroc_preset": 64.69,
+    "env_auroc_3d_roi_only": 67.41,
+    "u_model_err_auroc_preset": 66.65,
+    "h_lm_err_auroc": 66.51
+  }
+}

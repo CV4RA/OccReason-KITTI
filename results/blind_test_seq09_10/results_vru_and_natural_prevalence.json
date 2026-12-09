@@ -1,0 +1,152 @@
+{
+  "vru_vs_motor_breakdown": {
+    "counts": {
+      "hidden_motor": 389,
+      "hidden_vru": 24,
+      "static_neg": 413
+    },
+    "models": {
+      "Full10_GeomRule_GBDT": {
+        "motor_auroc": 65.5,
+        "motor_rec_at_10fpr": 11.83,
+        "motor_rec_at_20fpr": 41.39,
+        "motor_ece": 0.069,
+        "vru_auroc": 56.61,
+        "vru_rec_at_10fpr": 12.5,
+        "vru_rec_at_20fpr": 29.17,
+        "vru_ece": 0.4017
+      },
+      "ZS_Qwen7B_RGB": {
+        "motor_auroc": 50.96,
+        "motor_rec_at_10fpr": 9.0,
+        "motor_rec_at_20fpr": 18.77,
+        "motor_ece": 0.3459,
+        "vru_auroc": 49.07,
+        "vru_rec_at_10fpr": 4.17,
+        "vru_rec_at_20fpr": 12.5,
+        "vru_ece": 0.1693
+      },
+      "SFT_RGB_Only_7B_LoRA": {
+        "motor_auroc": 60.08,
+        "motor_rec_at_10fpr": 0.0,
+        "motor_rec_at_20fpr": 0.0,
+        "motor_ece": 0.2953,
+        "vru_auroc": 55.31,
+        "vru_rec_at_10fpr": 0.0,
+        "vru_rec_at_20fpr": 0.0,
+        "vru_ece": 0.2648
+      },
+      "DualHead_QG3DGC_Pure3D": {
+        "motor_auroc": 73.21,
+        "motor_rec_at_10fpr": 18.51,
+        "motor_rec_at_20fpr": 42.67,
+        "motor_ece": 0.0972,
+        "vru_auroc": 69.95,
+        "vru_rec_at_10fpr": 12.5,
+        "vru_rec_at_20fpr": 37.5,
+        "vru_ece": 0.2902
+      },
+      "QG3DGC_7B_LoRA_Preset5545": {
+        "motor_auroc": 64.9,
+        "motor_rec_at_10fpr": 22.37,
+        "motor_rec_at_20fpr": 38.05,
+        "motor_ece": 0.1442,
+        "vru_auroc": 61.37,
+        "vru_rec_at_10fpr": 8.33,
+        "vru_rec_at_20fpr": 20.83,
+        "vru_ece": 0.3098
+      },
+      "QG3DGC_7B_LoRA_RecRoI": {
+        "motor_auroc": 67.33,
+        "motor_rec_at_10fpr": 19.02,
+        "motor_rec_at_20fpr": 35.48,
+        "motor_ece": 0.0901,
+        "vru_auroc": 68.62,
+        "vru_rec_at_10fpr": 16.67,
+        "vru_rec_at_20fpr": 37.5,
+        "vru_ece": 0.3362
+      }
+    }
+  },
+  "natural_prevalence_env": {
+    "val08_n": 6684,
+    "val08_pos_rate_pct": 5.97,
+    "test09_10_n": 5741,
+    "test09_10_pos": 789,
+    "test09_10_pos_rate_pct": 13.74,
+    "models": {
+      "Full10_GeomRule_GBDT": {
+        "auroc": 68.09,
+        "pr_auc": 25.07,
+        "raw_ece": 0.3347,
+        "raw_brier": 0.2346,
+        "val08_temp_ece": 0.3437,
+        "val08_temp_brier": 0.2336,
+        "val08_prior_ece": 0.0719,
+        "val08_prior_brier": 0.1184,
+        "val08_temp_prior_ece": 0.078,
+        "val08_temp_prior_brier": 0.1223,
+        "val08_calibration_params": {
+          "T_star_val08": 1.5721,
+          "val08_nat_pos_rate": 0.0597,
+          "delta_prior_val08": -2.757,
+          "T_with_prior_val08": 2.7123
+        }
+      },
+      "SFT_RGB_Only_7B_LoRA": {
+        "auroc": 59.14,
+        "pr_auc": 16.99,
+        "raw_ece": 0.2226,
+        "raw_brier": 0.2681,
+        "val08_temp_ece": 0.2913,
+        "val08_temp_brier": 0.2188,
+        "val08_prior_ece": 0.1173,
+        "val08_prior_brier": 0.1309,
+        "val08_temp_prior_ece": 0.0822,
+        "val08_temp_prior_brier": 0.1238,
+        "val08_calibration_params": {
+          "T_star_val08": 2.7034,
+          "val08_nat_pos_rate": 0.0597,
+          "delta_prior_val08": -2.757,
+          "T_with_prior_val08": 5.4954
+        }
+      },
+      "DualHead_QG3DGC_Pure3D": {
+        "auroc": 72.89,
+        "pr_auc": 23.6,
+        "raw_ece": 0.2055,
+        "raw_brier": 0.174,
+        "val08_temp_ece": 0.2124,
+        "val08_temp_brier": 0.1735,
+        "val08_prior_ece": 0.0897,
+        "val08_prior_brier": 0.1214,
+        "val08_temp_prior_ece": 0.0912,
+        "val08_temp_prior_brier": 0.122,
+        "val08_calibration_params": {
+          "T_star_val08": 1.0925,
+          "val08_nat_pos_rate": 0.0597,
+          "delta_prior_val08": -2.757,
+          "T_with_prior_val08": 1.3912
+        }
+      },
+      "QG3DGC_7B_LoRA_RecRoI": {
+        "auroc": 66.73,
+        "pr_auc": 21.3,
+        "raw_ece": 0.2376,
+        "raw_brier": 0.1978,
+        "val08_temp_ece": 0.2485,
+        "val08_temp_brier": 0.1957,
+        "val08_prior_ece": 0.0841,
+        "val08_prior_brier": 0.122,
+        "val08_temp_prior_ece": 0.0872,
+        "val08_temp_prior_brier": 0.1227,
+        "val08_calibration_params": {
+          "T_star_val08": 1.2035,
+          "val08_nat_pos_rate": 0.0597,
+          "delta_prior_val08": -2.757,
+          "T_with_prior_val08": 1.3558
+        }
+      }
+    }
+  }
+}
