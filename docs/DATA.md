@@ -25,7 +25,7 @@ The `.bin` file contains single-scan voxel occupancy. SemanticKITTI documents `.
 | `occreason-kitti-clean-v4.zip` | Clean annotations and frozen Seq 08 predictions in `outputs/v4_clean/` |
 | `occreason-kitti-blind-seq09-10.zip` | Blind annotations, split manifest, natural-prevalence subsets, and frozen predictions in `outputs/blind_test_seq09_10/` |
 
-The [manifest](../data-release/release-manifest.json) lists counts, sizes, and SHA-256 digests. The paper analyses read the two Diag archives from `data/archives/`.
+The [benchmark-data branch](https://github.com/CV4RA/OccReason-KITTI/tree/benchmark-data/data-release/archives) hosts the four data archives. The [manifest](../data-release/release-manifest.json) lists counts, sizes, and SHA-256 digests. The paper analyses read the two Diag archives from `data/archives/`.
 
 For training or inference, point a copy of the annotations at local sensor files. `--require` checks the named files before saving.
 

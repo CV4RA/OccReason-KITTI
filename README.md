@@ -2,7 +2,7 @@
 
 **Spatial question answering and occluded-region occupancy on SemanticKITTI**
 
-[Data and licenses](docs/DATA.md) · [Reproduction](docs/REPRODUCE.md) · [Archive manifest](data-release/release-manifest.json) · [Checksums](data-release/SHA256SUMS)
+[Download data](https://github.com/CV4RA/OccReason-KITTI/tree/benchmark-data/data-release/archives) · [Data and licenses](docs/DATA.md) · [Reproduction](docs/REPRODUCE.md) · [Checksums](data-release/SHA256SUMS)
 
 OccReason-KITTI pairs single-sweep LiDAR or front RGB with spatial questions built using SemanticKITTI scene-completion targets. QG-3DGC estimates occupancy in the query region and answer error. The multimodal reference combines a 3D token bridge with Qwen2.5-VL-7B and LoRA.
 
